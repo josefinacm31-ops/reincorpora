@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reincorpora - Vuelve a brillar profesionalmente</title>
+  <meta name="description" content="Programa de recolocación para mujeres y mayores de 50: recuperar confianza, actualizar competencias y volver al mercado laboral." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --accent: #7c3aed; }
+    html,body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    /* subtle glass card */
+    .glass { background: rgba(255,255,255,0.6); backdrop-filter: blur(6px); }
+    /* hero image overlay gradient */
+    .hero-overlay { background: linear-gradient(90deg, rgba(18,18,18,0.65), rgba(18,18,18,0.2)); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-40">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-violet-600 to-pink-500 flex items-center justify-center text-white font-bold shadow-lg">R</div>
+          <div>
+            <a href="#" class="text-lg font-semibold">Reincorpora</a>
+            <div class="text-xs text-gray-400 -mt-0.5">Recupera tu carrera. Recupera tu confianza.</div>
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-6">
+          <a href="#how" class="text-sm hover:text-violet-600">Cómo funciona</a>
+          <a href="#testimonials" class="text-sm hover:text-violet-600">Historias</a>
+          <a href="#contact" class="text-sm hover:text-violet-600">Contacta</a>
+          <a href="#contact" class="ml-4 inline-flex items-center px-4 py-2 rounded-md bg-violet-600 text-white text-sm font-medium shadow hover:opacity-95">Inscríbete</a>
+        </div>
+
+        <div class="md:hidden">
+          <button id="mobileBtn" class="p-2 rounded-md bg-white/60 shadow">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden bg-white/90 border-b shadow">
+      <div class="px-4 py-4 flex flex-col gap-3">
+        <a href="#how" class="text-sm">Cómo funciona</a>
+        <a href="#testimonials" class="text-sm">Historias</a>
+        <a href="#contact" class="text-sm">Contacta</a>
+        <a href="#contact" class="mt-2 inline-flex items-center px-4 py-2 rounded-md bg-violet-600 text-white text-sm font-medium">Inscríbete</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="pt-20">
+    <section class="relative overflow-hidden">
+      <!-- background decorative images (mosaic) -->
+      <div class="absolute inset-0 grid grid-cols-2 md:grid-cols-4 gap-0 opacity-40">
+        <img src="https://i.imgur.com/8sGFX5u.jpeg" alt="" class="w-full h-full object-cover">
+        <img src="https://i.imgur.com/iIw0csO.jpeg" alt="" class="w-full h-full object-cover">
+        <img src="https://i.imgur.com/3pU3JgV.jpeg" alt="" class="w-full h-full object-cover">
+        <img src="https://i.imgur.com/aIP8x4p.jpeg" alt="" class="w-full h-full object-cover">
+      </div>
+
+      <div class="relative hero-overlay px-4 py-20">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div class="text-white">
+            <div class="bg-white/10 inline-block rounded-full px-3 py-1 text-sm font-medium mb-4">Programa para volver a ser empleable</div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+              Recupera tu carrera. <span class="text-violet-300">Recupera tu voz.</span>
+            </h1>
+            <p class="mt-6 text-lg max-w-xl">
+              Herramientas prácticas, mentoring humano y actualización de habilidades para mujeres que dejaron su trabajo por cuidar —y para mayores de 50— que quieren volver con fuerza al mercado laboral.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-white text-violet-700 font-semibold shadow hover:scale-[1.02]">
+                Inscríbete ahora
+              </a>
+              <a href="#how" class="inline-flex items-center justify-center px-6 py-3 rounded-md border border-white/30 text-white/90 font-medium glass">
+                Cómo funciona
+              </a>
+            </div>
+
+            <div class="mt-6 text-sm text-white/80 max-w-md">
+              <strong>¿Sin idea por dónde empezar?</strong> Te guiamos con tests de confianza, reciclaje en competencias digitales y simulaciones de entrevistas —sin tecnicismos ni postureo.
+            </div>
+
+            <div class="mt-6 flex gap-3 items-center">
+              <div class="text-xs text-white/80">¿Prefieres escribirnos?</div>
+              <a href="mailto:lanzaderabezana@gmail.com" class="text-sm font-medium underline">lanzaderabezana@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Card with form preview / benefits -->
+          <div class="glass rounded-2xl p-6 shadow-xl">
+            <h3 class="text-xl font-semibold mb-2">Formulario rápido</h3>
+            <p class="text-sm text-gray-700 mb-4">Déjanos tus datos y te contactamos para una sesión gratuita de diagnóstico.</p>
+
+            <form id="quickForm" class="space-y-3">
+              <div class="grid grid-cols-2 gap-2">
+                <input name="firstName" placeholder="Nombre" required class="col-span-1 px-3 py-2 rounded-md border" />
+                <input name="lastName" placeholder="Apellidos" class="col-span-1 px-3 py-2 rounded-md border" />
+              </div>
+              <input type="email" name="email" placeholder="Correo electrónico" required class="w-full px-3 py-2 rounded-md border" />
+              <input type="tel" name="phone" placeholder="Teléfono (opcional)" class="w-full px-3 py-2 rounded-md border" />
+              <div class="flex gap-2">
+                <select name="targetGroup" class="px-3 py-2 rounded-md border w-full">
+                  <option value="woman_returning">Mujer que retorna (cuidados)</option>
+                  <option value="over50">Mayor de 50</option>
+                  <option value="other">Otro</option>
+                </select>
+                <select name="availability" class="px-3 py-2 rounded-md border w-full">
+                  <option>Tiempo completo</option>
+                  <option>Media jornada</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <button type="submit" class="inline-flex items-center px-4 py-2 rounded-md bg-violet-600 text-white font-medium">Quiero mi sesión</button>
+                <div id="qfStatus" class="text-sm text-gray-500"></div>
+              </div>
+
+              <div class="text-xs text-gray-500">
+                Al enviarnos tus datos aceptas que te contactemos. Prometemos humanizar cada email.
+              </div>
+            </form>
+
+            <div class="mt-4 text-sm text-gray-600">
+              <strong>Rápido, real y con tacto.</strong> Nada de tests que te marean. Plan de acción en 48–72 horas laborales.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-2xl font-bold">Cómo te acompañamos</h2>
+        <p class="mt-3 text-gray-600">Un proceso claro en 4 pasos pensado para que vuelvas al mercado con confianza y herramientas reales.</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <div class="text-3xl mb-3">🧭</div>
+          <h3 class="font-semibold">Diagnóstico personal</h3>
+          <p class="mt-2 text-sm text-gray-600">Charlamos para detectar fortalezas y brechas sin juzgar.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <div class="text-3xl mb-3">🛠️</div>
+          <h3 class="font-semibold">Actualización de skills</h3>
+          <p class="mt-2 text-sm text-gray-600">Cursos prácticos y microproyectos para CV y LinkedIn.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="font-semibold">Mentoring humano</h3>
+          <p class="mt-2 text-sm text-gray-600">Mentoras con experiencia que te devuelven la confianza.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow">
+          <div class="text-3xl mb-3">📣</div>
+          <h3 class="font-semibold">Preparación al empleo</h3>
+          <p class="mt-2 text-sm text-gray-600">Simulación de entrevistas y apoyo en búsqueda activa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="bg-white/50 py-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <h3 class="text-2xl font-bold text-center">Historias reales</h3>
+        <p class="text-center text-gray-600 mt-2">Mujeres que regresaron al empleo y volvieron a creer en su talento.</p>
+
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <figure class="p-4 bg-gray-50 rounded-lg shadow">
+            <img src="https://i.imgur.com/3pU3JgV.jpeg" alt="Testimonio 1" class="w-full h-40 object-cover rounded" />
+            <blockquote class="mt-3 text-gray-700">"Creía que era demasiado tarde. En 3 meses actualicé mi CV y ahora trabajo medio tiempo en lo que me apasiona."</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Marta, 52 años</figcaption>
+          </figure>
+
+          <figure class="p-4 bg-gray-50 rounded-lg shadow">
+            <img src="https://i.imgur.com/iIw0csO.jpeg" alt="Testimonio 2" class="w-full h-40 object-cover rounded" />
+            <blockquote class="mt-3 text-gray-700">"Me ayudaron a darme cuenta de mis habilidades transferibles y a ganar confianza para entrevistas."</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Nuria, 44 años</figcaption>
+          </figure>
+
+          <figure class="p-4 bg-gray-50 rounded-lg shadow">
+            <img src="https://i.imgur.com/8sGFX5u.jpeg" alt="Testimonio 3" class="w-full h-40 object-cover rounded" />
+            <blockquote class="mt-3 text-gray-700">"El mentoring fue directo y humano. Nada de palabrejas: pasos claros y apoyo real."</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Carmen, 57 años</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & CTA -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div>
+          <h4 class="text-xl font-semibold">Preguntas frecuentes</h4>
+          <div class="mt-4 space-y-3 text-gray-700">
+            <div>
+              <div class="font-medium">¿Necesito conocimientos tecnológicos?</div>
+              <div class="text-sm text-gray-600">No. Adaptamos los contenidos según tu nivel y ritmo.</div>
+            </div>
+            <div>
+              <div class="font-medium">¿Y si tengo brechas largas en el CV?</div>
+              <div class="text-sm text-gray-600">Te enseñamos cómo explicar periodos de cuidado y mostrar competencias adquiridas.</div>
+            </div>
+            <div>
+              <div class="font-medium">¿Ofrecéis prácticas o empleo?</div>
+              <div class="text-sm text-gray-600">Conectamos con empresas y oportunidades; el foco es tu empleabilidad real.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 bg-violet-50 rounded-lg">
+          <h4 class="text-lg font-semibold">¿Lista para volver?</h4>
+          <p class="mt-2 text-gray-700">Rellena el formulario y te contactamos para una sesión de diagnóstico sin coste.</p>
+          <div class="mt-4">
+            <a href="#contact" class="inline-flex items-center px-4 py-2 rounded-md bg-violet-600 text-white font-medium">Quiero mi sesión</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FULL FORM -->
+    <section id="contact" class="bg-gradient-to-b from-white to-gray-50 py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-2xl shadow p-8">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <h3 class="text-2xl font-bold">Formulario de contacto</h3>
+              <p class="mt-1 text-gray-600">Cuéntanos tu situación y cómo quieres reincorporarte. Te responderemos en 48–72 h laborables.</p>
+            </div>
+            <div class="text-sm text-gray-500">Contacto directo: <a href="mailto:lanzaderabezana@gmail.com" class="underline">lanzaderabezana@gmail.com</a></div>
+          </div>
+
+          <form id="mainForm" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input name="firstName" required placeholder="Nombre*" class="px-3 py-2 rounded-md border" />
+            <input name="lastName" placeholder="Apellidos" class="px-3 py-2 rounded-md border" />
+            <input name="email" type="email" required placeholder="Correo electrónico*" class="px-3 py-2 rounded-md border" />
+            <input name="phone" type="tel" placeholder="Teléfono" class="px-3 py-2 rounded-md border" />
+            <label class="col-span-1 md:col-span-2">
+              <span class="text-sm font-medium">¿Cuál fue tu último trabajo y hace cuánto tiempo?</span>
+              <input name="lastWorked" placeholder="Ej. Administrativo - hace 6 años" class="mt-1 w-full px-3 py-2 rounded-md border" />
+            </label>
+
+            <label class="col-span-1 md:col-span-2">
+              <span class="text-sm font-medium">¿Qué te gustaría conseguir?</span>
+              <select name="goal" class="mt-1 w-full px-3 py-2 rounded-md border">
+                <option value="reincorporation">Reincorporarme a mi sector</option>
+                <option value="cambio">Cambio de sector</option>
+                <option value="reconversión">Reconversión + digital</option>
+                <option value="prueba">No lo sé — necesito orientación</option>
+              </select>
+            </label>
+
+            <label class="col-span-1 md:col-span-2">
+              <span class="text-sm font-medium">Cuéntanos en 1–2 líneas tu mayor preocupación</span>
+              <textarea name="concern" rows="4" class="mt-1 w-full px-3 py-2 rounded-md border" placeholder="Me preocupa la brecha tecnológica / no saber actualizar mi CV / falta de confianza..."></textarea>
+            </label>
+
+            <div class="flex items-center gap-3 col-span-1 md:col-span-2">
+              <input id="consent" name="consent" type="checkbox" required class="h-4 w-4" />
+              <label for="consent" class="text-sm text-gray-600">Acepto que me contacten y que traten mis datos para este fin.</label>
+            </div>
+
+            <div class="col-span-1 md:col-span-2 flex items-center justify-between">
+              <div id="formMsg" class="text-sm text-gray-600"></div>
+              <div class="flex items-center gap-3">
+                <button id="submitBtn" type="submit" class="inline-flex items-center px-5 py-2 rounded-md bg-violet-600 text-white font-medium">Enviar solicitud</button>
+                <button id="clearBtn" type="button" class="inline-flex items-center px-4 py-2 rounded-md border">Borrar</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="mt-6 text-xs text-gray-500">
+            Protegemos tu privacidad. Solo usaremos estos datos para responder tu consulta. Email de contacto: <a href="mailto:lanzaderabezana@gmail.com" class="underline">lanzaderabezana@gmail.com</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-12 bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div>
+          <div class="font-semibold text-lg">Reincorpora</div>
+          <div class="text-sm text-gray-300">Apoyo personalizado para volver al mercado laboral.</div>
+        </div>
+        <div class="text-sm text-gray-300">Contacto: <a href="mailto:lanzaderabezana@gmail.com" class="underline">lanzaderabezana@gmail.com</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- SCRIPTS -->
+  <script>
+    // ===== CONFIG =====
+    // REEMPLAZA esta URL por el endpoint real que te proporcionen.
+    // Puede ser un endpoint que acepte JSON POST. Ejemplo: "https://tu-api.com/forms/reincorpora"
+    const SUBMIT_ENDPOINT = "https://example.com/submit"; // <<< --- CAMBIA AQUÍ
+
+    // Email de contacto solicitado
+    const CONTACT_EMAIL = "lanzaderabezana@gmail.com";
+
+    // Mobile menu toggle
+    document.getElementById('mobileBtn').addEventListener('click', () => {
+      const m = document.getElementById('mobileMenu');
+      m.classList.toggle('hidden');
+    });
+
+    // Quick form handler (hero card)
+    const qForm = document.getElementById('quickForm');
+    const qStatus = document.getElementById('qfStatus');
+    qForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      qStatus.textContent = "Enviando...";
+      const data = Object.fromEntries(new FormData(qForm).entries());
+      data.source = "quickForm";
+      try {
+        // POST JSON to endpoint
+        const resp = await fetch(SUBMIT_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        if (resp.ok) {
+          qStatus.textContent = "¡Recibido! Te contactamos pronto.";
+          qForm.reset();
+        } else {
+          qStatus.textContent = "Error al enviar. Te dejamos el email: " + CONTACT_EMAIL;
+        }
+      } catch (err) {
+        console.error(err);
+        qStatus.textContent = "No se ha podido conectar. Usa " + CONTACT_EMAIL;
+      }
+    });
+
+    // Main form handler
+    const mainForm = document.getElementById('mainForm');
+    const formMsg = document.getElementById('formMsg');
+    const submitBtn = document.getElementById('submitBtn');
+    const clearBtn = document.getElementById('clearBtn');
+
+    clearBtn.addEventListener('click', () => {
+      mainForm.reset();
+      formMsg.textContent = "";
+    });
+
+    mainForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Basic client-side validation
+      const email = mainForm.querySelector('input[name="email"]').value.trim();
+      const name = mainForm.querySelector('input[name="firstName"]').value.trim();
+      const consent = mainForm.querySelector('input[name="consent"]').checked;
+      if (!name || !email || !consent) {
+        formMsg.textContent = "Rellena nombre, correo y acepta el consentimiento.";
+        formMsg.style.color = "rgb(120 113 255)";
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Enviando...";
+
+      const payload = Object.fromEntries(new FormData(mainForm).entries());
+      payload.source = "mainForm";
+      payload.submittedAt = new Date().toISOString();
+
+      try {
+        const response = await fetch(SUBMIT_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+
+        if (response.ok) {
+          formMsg.textContent = "¡Gracias! Hemos recibido tu solicitud. Te contactamos pronto.";
+          formMsg.style.color = "green";
+          mainForm.reset();
+        } else {
+          // servidor respondió con error; mostramos fallback
+          formMsg.textContent = "Ha habido un problema al enviar. Envía un email a " + CONTACT_EMAIL;
+          formMsg.style.color = "crimson";
+        }
+
+      } catch (err) {
+        console.error(err);
+        formMsg.textContent = "No se pudo conectar al servidor. Por favor escribe a " + CONTACT_EMAIL;
+        formMsg.style.color = "crimson";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Enviar solicitud";
+      }
+    });
+
+    // Friendly UX: smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Accessibility: focus outline for keyboard users
+    document.body.addEventListener('keyup', (e) => {
+      if (e.key === 'Tab') document.documentElement.classList.add('user-is-tabbing');
+    });
+  </script>
+</body>
+</html>
